@@ -2,9 +2,9 @@
 
 ### Data Visualization & Dashboard Design | Power BI
 
-LOOMIX is a data analytics and business intelligence project focused on identifying content opportunities in the anime industry.
+LOOMIX is a fictional streaming platform and the business context for this data analytics and business intelligence project, focused on identifying content opportunities in the anime industry.
 
-Developed from the perspective of a fictional streaming platform, LOOMIX transforms publicly available anime catalog data into interactive visual insights to support content acquisition, studio partnership screening, and format strategy decisions.
+Developed from the perspective of LOOMIX, the project transforms publicly available anime catalog data into interactive visual insights to support content acquisition, studio partnership screening, and format strategy decisions.
 
 The project was developed as part of the **Data Visualization and Dashboard Design** course at Tunis Business School, University of Tunis.
 
@@ -12,7 +12,7 @@ The project was developed as part of the **Data Visualization and Dashboard Desi
 
 ## Project Overview
 
-LOOMIX aims to help a streaming platform make more informed decisions about its anime content strategy.
+LOOMIX aims to help its content strategy team make more informed decisions about anime content acquisition and development.
 
 The dashboard addresses three main business questions:
 
@@ -144,5 +144,4 @@ Potential extensions include:
 **Bochra Messaoud**
 
 Tunis Business School — University of Tunis
-
 *Academic Project | Data Visualization and Dashboard Design | 2026–2027*
